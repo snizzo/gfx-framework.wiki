@@ -2,7 +2,7 @@ Gfx is a small and down-to-earth web framework mantained by Claudio Desideri and
 
 This documentation has been migrated from KDE wiki and has still to be formatted and adjusted.
 
-* [[Folders and MVC | Folders and Page Properties]]
+* [[Folders and Page Properties | Folders and Page Properties]]
 * [[Global and local configuration | Global and local configuration]]
 * [[Editing config files programmatically | Editing config files programmatically]]
 * [[Models | Models]]
