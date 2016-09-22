@@ -14,7 +14,7 @@ This documentation has been migrated from KDE wiki and has still to be formatted
 * [[Errors and logging | Errors and logging]]
 * [[Debugging | Debugging]]
 * [[Paginator | Paginator]]
-* [[get post headers | GET, POST and header data]]
+* [[GET, POST and header data | GET, POST and header data]]
 * [[Filesystem utilities | Filesystem utilities]]
 * [[Image processing | Image processing]]
 * [[Network utilities | Network utilities]]
