@@ -15,7 +15,8 @@ $postdata = array(
 			)
 	
 $s = new ENetworkSocket("http://localhost");
-$c = $s->post("index.php", $postdata);
+$s->set_post_data($postdata);
+$c = $s->post("index.php");
 ```
 
 This will set content of $c to the content of *http://localhost/index.php* performing a post request and
