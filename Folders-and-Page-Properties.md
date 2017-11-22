@@ -4,14 +4,14 @@ In order to prepare your server to host a Gfx application please refer to the [[
  
 Unzipping our latest package in your DocumentRoot will create a standard directory tree for you.
 
-##Gfx root folder structure
+## Gfx root folder structure
 * **index.php**: handles every request. Shouldn't be moved or modified.
 * **.htaccess**: responsible for Gfx URL rewriting, shouldn't be moved or modified.
 * **/gfx3/src**: contains all the source of Gfx
 * **/gfx3/libs**: put here any php file that will be loaded and handled as an external library available for all subsites.
 * **/gfx3/docs**: contains some small hand txt documentation files (can be outdated)
 
-##Main site and subsites folder structure
+## Main site and subsites folder structure
 * **/config**: contains all the configuration files of the website
 * **/models**: contains all the models
 * **/controllers**: contains all the controllers
@@ -21,7 +21,7 @@ Unzipping our latest package in your DocumentRoot will create a standard directo
 ----------------
 In order to create a sub-website with its config, models etc... just create a folder called "config" inside the folder you want to become a subsite. Remember to create a proper *generic.conf.php*, *database.conf.php* and *rewrite.conf.php*. Grab them from the main website and then modify them according to your needs if you don't know how to write them.
 
-##Finding paths
+## Finding paths
 There's a handy class that stores all useful absolute paths: **ELoader**. This class is also responsible for the actual load and execution of the Gfx framework. 
 
 Let's suppose we have installed Gfx in */var/www/html* which responds to *http://localhost*. URL called is *http://localhost/admin*. Then **ELoader** will have those attributes set:
@@ -37,7 +37,7 @@ Let's suppose we have installed Gfx in */var/www/html* which responds to *http:/
 * **ELoader::$views_path** = */var/www/html/admin/views*
 * **ELoader::$locallibs_path** = */var/www/html/admin/libs*
 
-##Other webpage properties
+## Other webpage properties
 The class **EPageProperties** has some userful methods that gives infos about the current web page.
 
 * **EPageProperties::get_current_website_url()** = *http://localhost* or for example *http://www.example.com*
