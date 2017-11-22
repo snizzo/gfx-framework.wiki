@@ -79,3 +79,16 @@ Rewriting can be enabled/disabled via generic.conf.php:
 rewrite|yes
 rewrite|no
 ```
+
+-------------------------
+### More GFX applications on the same web-server
+In order to permit installations (and correct executions) of more GFX apps and the same webserver under the same domain name, <code>rewrite_root</code> variable is defined in the <code>config/generic.conf.php</code>.
+
+Its value should be the path of the folder where the GFX application is installed, excluding the domain name. For example, if we install the app **Demo App** inside the folder called <code>demo_app</code> located in <code>http://localhost/demo_app</code> our <code>generic.conf.php</code> should assume this value:
+
+<code>
+<?php die(); ?>
+rewrite_root|/demo_app
+</code>
+
+It will trigger the correct rewrite of the paths.
